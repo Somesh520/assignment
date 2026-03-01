@@ -1,0 +1,133 @@
+{
+	"info": {
+		"_postman_id": "038317d7-e23a-446a-ab0a-115f01adbb18",
+		"name": "Crystal Shuttle Credit System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Register Customer",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"first_name\": \"John\",\n    \"last_name\": \"Doe\",\n    \"age\": 35,\n    \"monthly_income\": 70000,\n    \"phone_number\": \"9876543210\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Check Eligibility",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"customer_id\": 1,\n    \"loan_amount\": 150000,\n    \"interest_rate\": 10,\n    \"tenure\": 12\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/check-eligibility",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"check-eligibility"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Loan",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"customer_id\": 1,\n    \"loan_amount\": 150000,\n    \"interest_rate\": 10,\n    \"tenure\": 12\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/create-loan",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"create-loan"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "View Loan",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/view-loan/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"view-loan",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "View Loans by Customer",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/view-loans/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"view-loans",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
